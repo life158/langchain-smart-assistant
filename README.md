@@ -102,3 +102,7 @@ ruff check .
 2. `MemorySaver` 只在当前 CLI 进程存活，重启后不会保留历史；可替换为 SQLite 或 PostgreSQL checkpoint。
 3. PDF 当前仅提取可复制文本，扫描件需要额外接入 OCR。
 4. RAG 评测尚未覆盖生成答案的正确性、引用忠实度和拒答质量。
+
+## License
+
+本项目采用 [MIT License](LICENSE)。
