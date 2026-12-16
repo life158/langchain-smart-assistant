@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "langchain-smart-assistant"
+version = "0.1.0"
+description = "A tool-using Chinese assistant with multi-format RAG and hybrid retrieval."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "dashscope>=1.20.0",
+  "jieba>=0.42.1",
+  "langchain>=1.0.0",
+  "langchain-community>=0.3.0",
+  "langgraph>=0.2.0",
+  "numpy>=1.26.0",
+  "pypdf>=5.0.0",
+  "python-dotenv>=1.0.1",
+  "python-docx>=1.1.0",
+  "rank-bm25>=0.2.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0", "ruff>=0.8.0"]
+
+[project.scripts]
+smart-assistant = "smart_assistant.cli:main"
+smart-assistant-eval = "smart_assistant.eval_runner:main"
+smart-assistant-rag-index = "smart_assistant.rag.indexer:main"
+smart-assistant-rag-search = "smart_assistant.rag.retriever:main"
+smart-assistant-rag-eval = "smart_assistant.rag.eval_runner:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/smart_assistant"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

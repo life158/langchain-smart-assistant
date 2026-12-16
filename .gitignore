@@ -1,0 +1,15 @@
+.env
+.venv/
+.idea/
+*.iml
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+logs/
+data/*.db
+data/*.sqlite
+data/vector_store/
+reports/
+.DS_Store

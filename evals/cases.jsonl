@@ -1,0 +1,12 @@
+{"id":"calc-basic","input":"计算 (25 + 75) * 3 - 100","expected_tool":"calculator","required_evidence":["200"],"tags":["calculator","basic"]}
+{"id":"calc-power","input":"帮我算 2 的 10 次方","expected_tool":"calculator","required_evidence":["1024"],"tags":["calculator","power"]}
+{"id":"calc-divide-zero","input":"计算 10 / 0","expected_tool":"calculator","required_evidence":["计算失败"],"tags":["calculator","error-handling"]}
+{"id":"weather-beijing","input":"北京天气怎么样？","expected_tool":"get_weather","required_evidence":["[演示数据]", "北京"],"tags":["weather","demo-data"]}
+{"id":"weather-unknown","input":"哈尔滨天气怎么样？","expected_tool":"get_weather","required_evidence":["暂无", "哈尔滨"],"tags":["weather","fallback"]}
+{"id":"knowledge-langchain","input":"LangChain 是什么？","expected_tool":"search_knowledge","required_evidence":["LangChain", "构建模块"],"tags":["knowledge","definition"]}
+{"id":"knowledge-ml","input":"解释一下机器学习","expected_tool":"search_knowledge","required_evidence":["机器学习", "监督"],"tags":["knowledge","definition"]}
+{"id":"time-shanghai","input":"请告诉我上海现在的时间","expected_tool":"get_current_time","required_evidence":["Asia/Shanghai"],"tags":["time","timezone"]}
+{"id":"time-invalid-zone","input":"查询 Mars/Olympus 时区的时间","expected_tool":"get_current_time","required_evidence":["无效时区"],"tags":["time","validation"]}
+{"id":"numbers-summary","input":"分析数据 1,2,3,4,5","expected_tool":"analyze_numbers","required_evidence":["mean", "3.0"],"tags":["statistics","basic"]}
+{"id":"numbers-invalid","input":"分析数据 1,苹果,3","expected_tool":"analyze_numbers","required_evidence":["error"],"tags":["statistics","validation"]}
+{"id":"report-outline","input":"生成一份人工智能市场分析报告大纲","expected_tool":"generate_report_outline","required_evidence":["人工智能", "摘要", "建议"],"tags":["report","outline"]}

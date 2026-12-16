@@ -1,0 +1,25 @@
+{"id": "agent-basic-001", "query": "Agent 是根据什么来决定直接回答用户，还是调用工具完成任务？", "expected_sources": ["01-langchain-agent.md"], "expected_keywords": ["用户问题", "决定", "调用工具"]}
+{"id": "agent-basic-002", "query": "在工具调用过程中，模型和工具是如何交互的？", "expected_sources": ["01-langchain-agent.md"], "expected_keywords": ["生成工具名称", "参数", "执行", "返回结果"]}
+{"id": "langgraph-memory-001", "query": "LangGraph 记忆机制中，如何实现多轮对话的连贯性？", "expected_sources": ["02-langgraph-memory.md"], "expected_keywords": ["StateGraph", "状态", "Checkpointer", "持久化"]}
+{"id": "rag-overview-001", "query": "RAG 检索增强生成主要解决了大模型的哪些问题？", "expected_sources": ["03-rag-overview.md"], "expected_keywords": ["幻觉问题", "时效限制", "私域数据"]}
+{"id": "vector-db-001", "query": "文本被转化为向量后，查询时通常通过什么方式找出相关文档片段？", "expected_sources": ["04-vector-database.md"], "expected_keywords": ["余弦相似度", "欧氏距离", "向量"]}
+{"id": "rag-eval-001", "query": "评估 RAG 系统时，有哪些常用的开源评估框架？", "expected_sources": ["05-rag-evaluation.md"], "expected_keywords": ["Ragas", "TruLens", "LLM-as-a-Judge"]}
+{"id": "rag-retrieval-eval-001", "query": "RAG 检索效果评测中，Recall@K 的计算方式是什么？", "expected_sources": ["text/01-rag-retrieval-eval.txt"], "expected_keywords": ["前 K 个", "命中", "真实答案", "总样本数"]}
+{"id": "rag-retrieval-eval-002", "query": "如果检索结果中没有命中真实答案，MRR 指标如何计算？", "expected_sources": ["text/01-rag-retrieval-eval.txt"], "expected_keywords": ["倒数排名", "得分记为 0", "MRR"]}
+{"id": "agent-tool-calling-001", "query": "如何统计 Agent 工具调用的参数格式正确率？", "expected_sources": ["text/02-agent-tool-calling.txt"], "expected_keywords": ["JSON Schema", "参数合法", "总工具调用次数"]}
+{"id": "agent-tool-calling-002", "query": "当工具执行遇到无法恢复的错误时，Agent 应该怎么做？", "expected_sources": ["text/02-agent-tool-calling.txt"], "expected_keywords": ["无法恢复", "反馈", "无限重试"]}
+{"id": "rag-generation-eval-001", "query": "如何衡量模型生成的回答是否完全基于检索到的上下文？", "expected_sources": ["text/03-rag-generation-eval.txt"], "expected_keywords": ["忠实度", "Faithfulness", "幻觉", "陈述数量"]}
+{"id": "agent-planning-eval-001", "query": "如果 Agent 连续多次调用同一工具且参数未发生变化，会触发什么机制？", "expected_sources": ["text/04-agent-planning-eval.txt"], "expected_keywords": ["循环保护机制", "强制中断", "提示用户"]}
+{"id": "agent-tool-pdf-001", "query": "为了让模型选择工具的正确率更高，对工具的描述有什么要求？", "expected_sources": ["pdf/01-Agent 工具调用机制说明.pdf"], "expected_keywords": ["JSON Schema", "功能描述", "参数要求"]}
+{"id": "agent-tool-pdf-002", "query": "系统捕获模型的调用意图后，执行结果是如何处理的？", "expected_sources": ["pdf/01-Agent 工具调用机制说明.pdf"], "expected_keywords": ["实际执行", "上下文", "重新提交"]}
+{"id": "rag-pdf-001", "query": "RAG 系统中，为什么要对长文档进行切分处理？", "expected_sources": ["pdf/02-RAG 系统核心组件说明.pdf"], "expected_keywords": ["上下文窗口限制", "文本块", "重叠度"]}
+{"id": "rag-pdf-002", "query": "在 RAG 系统架构中，负责将文本块转换为高维向量的是什么组件？", "expected_sources": ["pdf/02-RAG 系统核心组件说明.pdf"], "expected_keywords": ["嵌入模型", "Embedding Model", "语义特征"]}
+{"id": "agent-memory-pdf-001", "query": "Agent 的短期记忆通常是指什么？", "expected_sources": ["pdf/03-Agent 记忆机制说明.pdf"], "expected_keywords": ["对话历史记录", "多轮交互", "指代"]}
+{"id": "rag-pdf-opt-001", "query": "在 RAG 检索前，如何解决用户原始提问指代不明的问题？", "expected_sources": ["pdf/04-RAG 检索优化策略说明.pdf"], "expected_keywords": ["查询重写", "Query Rewriting", "改写或扩展"]}
+{"id": "rag-pdf-opt-002", "query": "引入重排序模型（Rerank）对召回结果进行二次打分有什么好处？", "expected_sources": ["pdf/04-RAG 检索优化策略说明.pdf"], "expected_keywords": ["Cross-Encoder", "二次打分", "降低幻觉"]}
+{"id": "agent-word-001", "query": "Agent 工具集成项目中，工具执行超时或返回错误时的验收标准是什么？", "expected_sources": ["word/01-Agent 工具集成项目需求说明.docx"], "expected_keywords": ["捕获异常", "标准化", "重试"]}
+{"id": "rag-word-001", "query": "RAG 知识库管理后台需要支持哪些格式的批量上传？", "expected_sources": ["word/02-RAG 知识库管理后台需求说明.docx"], "expected_keywords": ["PDF", "Word", "TXT"]}
+{"id": "rag-word-002", "query": "当知识库中的文档发生修改或删除时，后台系统需要做什么？", "expected_sources": ["word/02-RAG 知识库管理后台需求说明.docx"], "expected_keywords": ["重新向量化", "清理", "时效性"]}
+{"id": "agent-word-002", "query": "多轮对话 Agent 交互系统中，如何防止上下文过长？", "expected_sources": ["word/03-多轮对话 Agent 交互系统需求说明.docx"], "expected_keywords": ["自动摘要", "滑动窗口", "截断机制"]}
+{"id": "agent-word-003", "query": "当用户问题模糊或缺失关键信息时，Agent 应该采取什么策略？", "expected_sources": ["word/03-多轮对话 Agent 交互系统需求说明.docx"], "expected_keywords": ["主动追问", "引导", "猜测"]}
+{"id": "rag-generation-eval-002", "query": "如何通过 LLM 来评估生成的回答是否直接解决了用户问题？", "expected_sources": ["text/03-rag-generation-eval.txt"], "expected_keywords": ["LLM-as-a-Judge", "答案相关性", "冗余信息"]}
